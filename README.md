@@ -1,6 +1,6 @@
 # Footwear Store eCommerce Platform
 
-Production-style full-stack footwear eCommerce system with clean modular architecture.
+Production-ready full-stack Footwear eCommerce platform built with React, FastAPI, PostgreSQL, Docker, JWT Authentication, and RESTful APIs.
 
 ## Stack
 
